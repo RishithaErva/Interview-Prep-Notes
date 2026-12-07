@@ -38,12 +38,13 @@ and the **original PDF**.
 
 ## 📄 Coding Questions and Extra PDFs
 
-| PDF | What's inside |
+| File | What's inside |
 |---|---|
-| [Coding Questions and Solutions (one per page)](<3.Coding_Questions_and_Extra_PDFs/Coding Questions and Solutions (one per page).pdf>) | 147 coding problems (LeetCode, practice problems, Meltwater OA, Apple, MathWorks PYQs): each problem with one example and its solution code on its own page; clickable bookmarks |
-| [Placement Interview Question Bank](<3.Coding_Questions_and_Extra_PDFs/Placement Interview Question Bank.pdf>) | Question bank by subject, including questions asked by seniors |
-| [Python](<3.Coding_Questions_and_Extra_PDFs/Python.pdf>) | Python notes |
-| [SQL](<3.Coding_Questions_and_Extra_PDFs/SQL.pdf>) | SQL notes |
+| [DSA Questions From the Question Bank](3.Coding_Questions/) | 163 DSA questions from the question bank (asked by seniors + likely): question, one example and C++ code for each |
+| [Coding Questions and Solutions](<3.Coding_Questions/Coding Questions and Solutions.pdf>) | 108 coding problems with solutions (LeetCode, practice problems, Meltwater OA, Apple, MathWorks PYQs): each problem with one example and its code on its own page; clickable bookmarks |
+| [Placement Interview Question Bank](<Placement Interview Question Bank.pdf>) | Question bank by subject (C/C++, OOP, OS, CN, DBMS, system design, HR, ...); the DSA questions are in the README above |
+| [Python](<3.Coding_Questions/Python.pdf>) | Python notes |
+| [SQL](<3.Coding_Questions/SQL.pdf>) | SQL notes |
 
 ## Suggested order before an interview
 
